@@ -71,7 +71,7 @@ I have built multiple real-world projects that helped me gain practical exposure
 - Deployed using GitHub Pages  
 
 🔗 **Live Demo:** https://saizan-shaikh.github.io/  
-🔗 **GitHub Repo:** https://github.com/saizan-shaikh/saizan-shaikh.github.io
+🔗 **GitHub Repo:** https://github.com/saizan-shaikh/my-portfolio
 
 ---
 
